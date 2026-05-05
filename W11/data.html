@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Users List</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f4f4;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    table {
+      width: 90%;
+      margin: 30px auto;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0 0 10px gray;
+    }
+
+    th, td {
+      padding: 10px;
+      border: 1px solid #ccc;
+      text-align: center;
+    }
+
+    th {
+      background: #007bff;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>Registered Users</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Mobile</th>
+      <th>DOB</th>
+      <th>City</th>
+      <th>Address</th>
+    </tr>
+  </thead>
+
+  <tbody id="userTable"></tbody>
+</table>
+
+<script>
+  // Get users from localStorage
+  let users = JSON.parse(localStorage.getItem("users")) || [];
+
+  let table = document.getElementById("userTable");
+
+  // Loop and display
+  users.forEach(u => {
+    let row = `
+      <tr>
+        <td>${u.name}</td>
+        <td>${u.email}</td>
+        <td>${u.mobile}</td>
+        <td>${u.dob ? new Date(u.dob).toLocaleDateString() : ''}</td>
+        <td>${u.city}</td>
+        <td>${u.address}</td>
+      </tr>
+    `;
+    table.innerHTML += row;
+  });
+</script>
+
+</body>
+</html>

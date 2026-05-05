@@ -1,0 +1,72 @@
+{
+  "pune": {
+    "temperature": "32°C",
+    "humidity": "45%",
+    "condition": "Sunny"
+  },
+  "mumbai": {
+    "temperature": "35°C",
+    "humidity": "80%",
+    "condition": "Cloudy"
+  },
+  "delhi": {
+    "temperature": "40°C",
+    "humidity": "20%",
+    "condition": "Clear"
+  },
+  "bangalore": {
+    "temperature": "26°C",
+    "humidity": "60%",
+    "condition": "Rainy"
+  },
+  "chennai": {
+    "temperature": "34°C",
+    "humidity": "70%",
+    "condition": "Humid"
+  },
+  "kolkata": {
+    "temperature": "33°C",
+    "humidity": "75%",
+    "condition": "Partly Cloudy"
+  },
+  "hyderabad": {
+    "temperature": "31°C",
+    "humidity": "50%",
+    "condition": "Sunny"
+  },
+  "ahmedabad": {
+    "temperature": "38°C",
+    "humidity": "30%",
+    "condition": "Hot"
+  },
+  "jaipur": {
+    "temperature": "39°C",
+    "humidity": "25%",
+    "condition": "Dry"
+  },
+  "lucknow": {
+    "temperature": "36°C",
+    "humidity": "40%",
+    "condition": "Clear"
+  },
+  "chandigarh": {
+    "temperature": "35°C",
+    "humidity": "35%",
+    "condition": "Sunny"
+  },
+  "bhopal": {
+    "temperature": "33°C",
+    "humidity": "50%",
+    "condition": "Partly Cloudy"
+  },
+  "kochi": {
+    "temperature": "29°C",
+    "humidity": "85%",
+    "condition": "Rainy"
+  },
+  "goa": {
+    "temperature": "30°C",
+    "humidity": "80%",
+    "condition": "Humid"
+  }
+}
